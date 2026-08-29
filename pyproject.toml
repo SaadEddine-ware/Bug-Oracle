@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bug-oracle"
+version = "1.0.0"
+description = "A clairvoyant CLI that predicts bugs in your code with dramatic flair"
+readme = "README.md"
+license = "GPL-3.0-or-later"
+requires-python = ">=3.9"
+authors = [
+    { name = "AKUMA-creator-ng" },
+]
+keywords = ["bugs", "fortune", "fun", "debugging", "divination"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Utilities",
+    "Topic :: Games/Entertainment",
+]
+
+[project.scripts]
+bug-oracle = "bug_oracle.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/AKUMA-creator-ng/Bug-Oracle"
+Repository = "https://github.com/AKUMA-creator-ng/Bug-Oracle"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+
+[tool.ruff]
+target-version = "py39"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "N", "UP", "B", "SIM"]
