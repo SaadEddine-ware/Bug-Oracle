@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="title desc">
+  <title id="title">Bug Oracle</title>
+  <desc id="desc">A dark mystical terminal banner with a crystal ball, omens, and severity symbols for a bug-predicting joke CLI.</desc>
+  <defs>
+    <radialGradient id="orb" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#b967ff"/>
+      <stop offset="55%" stop-color="#4b1f78"/>
+      <stop offset="100%" stop-color="#11111c"/>
+    </radialGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07070c"/>
+      <stop offset="100%" stop-color="#141024"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#b967ff"/>
+      <stop offset="100%" stop-color="#ffb86c"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#b967ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#b967ff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#b967ff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#211a32" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .sweep { animation: sweep 8s linear infinite; }
+      .orbit { transform-origin: 102px 104px; animation: spin 18s linear infinite; }
+      .pulse { animation: pulse 2.8s ease-in-out infinite; }
+      .blink { animation: blink 1s steps(1) infinite; }
+      @keyframes sweep { from { transform: translateX(-200px); } to { transform: translateX(1220px); } }
+      @keyframes spin { to { transform: rotate(360deg); } }
+      @keyframes pulse { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) { .sweep,.orbit,.pulse,.blink { animation: none !important; } }
+    </style>
+  </defs>
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect width="1200" height="320" fill="url(#grid)" opacity="0.6"/>
+  <g class="sweep"><rect x="0" y="0" width="180" height="320" fill="url(#sweep)"/></g>
+  <rect x="1" y="1" width="1198" height="318" rx="18" fill="none" stroke="#33274a" stroke-width="2"/>
+  <g transform="translate(10 0)">
+    <g class="orbit">
+      <ellipse cx="102" cy="104" rx="76" ry="26" fill="none" stroke="#b967ff" stroke-width="1" opacity="0.7"/>
+      <ellipse cx="102" cy="104" rx="26" ry="76" fill="none" stroke="#ffb86c" stroke-width="1" opacity="0.45" transform="rotate(35 102 104)"/>
+      <circle cx="174" cy="104" r="4" fill="#ffb86c"/>
+    </g>
+    <circle class="pulse" cx="102" cy="104" r="64" fill="#b967ff" opacity="0.18" filter="url(#glow)"/>
+    <circle cx="102" cy="104" r="46" fill="url(#orb)" stroke="url(#edge)" stroke-width="2"/>
+    <path d="M78 118 Q102 74 126 118 Q102 136 78 118 Z" fill="#e6d6ff" opacity="0.75"/>
+    <path d="M102 72 V58 M67 88 L56 78 M137 88 L148 78" stroke="#ffb86c" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <text x="182" y="86" font-size="48" font-weight="700" fill="#e0e0e0">BUG ORACLE</text>
+  <text x="546" y="86" font-size="17" font-weight="700" fill="#b967ff">CLAIRVOYANT CLI</text>
+  <text x="184" y="124" font-size="16" fill="#8b949e">Three omens. Four severities. One hopeful verdict. Zero static analysis.</text>
+  <g transform="translate(58 188)">
+    <rect width="196" height="64" rx="12" fill="#12121f" stroke="#33274a"/>
+    <text x="16" y="26" font-size="12" fill="#8b949e">INPUT</text>
+    <text x="16" y="49" font-size="16" fill="#e0e0e0">--target label</text>
+  </g>
+  <path d="M254 220 H320" stroke="#b967ff" stroke-width="2" fill="none" stroke-dasharray="7 9"/><path d="M310 215 L320 220 L310 225 Z" fill="#b967ff"/>
+  <g transform="translate(320 188)">
+    <rect width="196" height="64" rx="12" fill="#12121f" stroke="#b967ff"/>
+    <text x="16" y="26" font-size="12" fill="#b967ff">DRAW</text>
+    <text x="16" y="49" font-size="16" fill="#e0e0e0">3 random omens</text>
+  </g>
+  <path d="M516 220 H582" stroke="#b967ff" stroke-width="2" fill="none" stroke-dasharray="7 9"/><path d="M572 215 L582 220 L572 225 Z" fill="#b967ff"/>
+  <g transform="translate(582 188)">
+    <rect width="196" height="64" rx="12" fill="#12121f" stroke="#ffb86c"/>
+    <text x="16" y="26" font-size="12" fill="#ffb86c">JUDGE</text>
+    <text x="16" y="49" font-size="16" fill="#e0e0e0">severity symbols</text>
+  </g>
+  <path d="M778 220 H844" stroke="#b967ff" stroke-width="2" fill="none" stroke-dasharray="7 9"/><path d="M834 215 L844 220 L834 225 Z" fill="#b967ff"/>
+  <g transform="translate(844 188)">
+    <rect width="296" height="64" rx="12" fill="#12121f" stroke="#50fa7b"/>
+    <text x="16" y="26" font-size="12" fill="#50fa7b">VERDICT</text>
+    <text x="16" y="49" font-size="16" fill="#e0e0e0">one good omen</text>
+  </g>
+  <text x="58" y="290" font-size="13" fill="#8b949e">entertainment  |  deterministic structure  |  random content</text>
+  <rect class="blink" x="560" y="278" width="9" height="15" fill="#b967ff"/>
+</svg>

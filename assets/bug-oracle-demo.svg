@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 380" width="1000" height="380" role="img" aria-labelledby="title desc">
+  <title id="title">Bug Oracle terminal demo</title>
+  <desc id="desc">Terminal session showing the Bug Oracle casting a reading with three omens, severity markers, and a hopeful final verdict.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07070c"/>
+      <stop offset="100%" stop-color="#141024"/>
+    </linearGradient>
+    <style>
+      text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .line { animation: appear 0.25s ease-out both; }
+      .l1 { animation-delay: 0.1s; } .l2 { animation-delay: 0.7s; } .l3 { animation-delay: 1.4s; }
+      .l4 { animation-delay: 2.1s; }
+      .cursor { animation: blink 1s steps(1) infinite; }
+      @keyframes appear { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) { .line,.cursor { animation: none !important; opacity: 1; } }
+    </style>
+  </defs>
+  <rect width="1000" height="380" fill="url(#bg)"/>
+  <rect x="24" y="20" width="952" height="340" rx="14" fill="#0b0b13" stroke="#33274a" stroke-width="2"/>
+  <path d="M24 62 H976" stroke="#33274a" stroke-width="1"/>
+  <circle cx="52" cy="41" r="6" fill="#ff5f57"/><circle cx="74" cy="41" r="6" fill="#febc2e"/><circle cx="96" cy="41" r="6" fill="#28c840"/>
+  <text x="124" y="47" font-size="14" fill="#8b949e">bug-oracle - celestial debugger</text>
+  <text class="line l1" x="56" y="98" font-size="17" fill="#e0e0e0">$ bug-oracle --target src/main.py</text>
+  <text class="line l2" x="56" y="132" font-size="16" fill="#b967ff">The Bug Oracle gazes into src/main.py...</text>
+  <text x="56" y="160" font-size="16" fill="#8b949e">Consulting the celestial debugger...</text>
+  <rect x="56" y="182" width="888" height="112" rx="10" fill="#12121f" stroke="#33274a"/>
+  <text x="76" y="212" font-size="15" fill="#ffb86c">  [~] The first omen:</text>
+  <text x="76" y="238" font-size="15" fill="#e0e0e0">      A stray semicolon haunts the void...</text>
+  <text x="76" y="264" font-size="15" fill="#ffb86c">  [!!] The second omen:</text>
+  <text x="76" y="288" font-size="15" fill="#e0e0e0">      I see an off-by-one error in your future...</text>
+  <text class="line l4" x="56" y="332" font-size="16" fill="#50fa7b">Yet there is hope: The stars smile upon your test coverage...</text>
+  <rect class="cursor" x="888" y="320" width="9" height="16" fill="#b967ff"/>
+</svg>
